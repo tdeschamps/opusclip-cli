@@ -40,7 +40,7 @@ jobs:
       - name: golangci-lint
         # Action v9 runs on Node 24; the linter is pinned via `version` below so
         # the toolchain stays compatible with this job's Go version.
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.5.0
 
